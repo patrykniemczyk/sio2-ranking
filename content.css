@@ -1,0 +1,90 @@
+.s2r-toolbar {
+  display: inline-flex;
+  align-items: center;
+  margin: 0.75rem 0 0.25rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: var(--bs-border-radius, 0.375rem);
+  background-color: var(--bs-tertiary-bg, #f8f9fa);
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+
+.s2r-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+  line-height: 1.2;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.s2r-checkbox-label .form-check-input {
+  flex: none;
+  float: none;
+  width: 1em;
+  height: 1em;
+  margin: 0;
+  cursor: pointer;
+}
+
+tr.s2r-gain-row > th {
+  padding: 0.25rem 0.3rem;
+  border-top: 1px solid var(--bs-border-color, #dee2e6);
+  border-bottom: 2px solid var(--bs-border-color-translucent, rgba(0, 0, 0, 0.2));
+  background-color: var(--bs-tertiary-bg, #f1f3f5);
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+th.s2r-gain-cell {
+  min-width: 2.5rem;
+  text-align: center;
+  background: linear-gradient(
+      to top,
+      color-mix(in srgb, var(--bs-primary, #0d6efd) 24%, transparent) 3px,
+      transparent 3px
+    )
+    left bottom / var(--s2r-bar-width, 0%) 100% no-repeat;
+}
+
+th.s2r-gain-total {
+  border-left: 1px solid var(--bs-border-color, #dee2e6);
+  text-align: center;
+}
+
+table.s2r-active th.s2r-task-header[data-s2r-round]::after {
+  content: attr(data-s2r-round);
+  display: block;
+  margin-top: 1px;
+  font-size: 0.65rem;
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--bs-secondary-color, #6c757d);
+}
+
+.s2r-hidden {
+  display: none !important;
+}
+
+.s2r-round-divider {
+  box-shadow: inset 1px 0 var(--bs-border-color, #dee2e6) !important;
+}
+
+.s2r-no-divider {
+  box-shadow: none !important;
+}
+
+table.staszic-ranking.s2r-active tbody tr.s2r-current-user > td {
+  background-color: color-mix(in srgb, var(--bs-success, #198754) 11%, var(--bs-body-bg, #ffffff));
+}
+
+table.staszic-ranking.s2r-active tbody tr.s2r-current-user > td:first-child {
+  box-shadow: inset 3px 0 color-mix(in srgb, var(--bs-success, #198754) 70%, transparent);
+}

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "sio2-ranking",
+  "version": "1.0.0",
+  "author": "Patryk Niemczyk",
+  "description": "Sortuje zadania w rankingu SIO2 według opłacalności dobicia względem twojego wyniku.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://sio2.staszic.waw.pl/c/*/r/*",
+        "https://sio2.staszic.waw.pl/c/*/ranking/*",
+        "https://sio2.mimuw.edu.pl/c/*/r/*",
+        "https://sio2.mimuw.edu.pl/c/*/ranking/*",
+        "https://szkopul.edu.pl/c/*/r/*",
+        "https://szkopul.edu.pl/c/*/ranking/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
